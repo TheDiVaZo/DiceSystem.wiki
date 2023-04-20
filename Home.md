@@ -1,1 +1,1 @@
-Welcome to the DiceSystem wiki! Eboy
+Welcome to the DiceSystem fwiki! Eboy
