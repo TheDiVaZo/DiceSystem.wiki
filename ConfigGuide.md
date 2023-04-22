@@ -67,20 +67,23 @@ settings:
       file: ".py"
       
     DenizenScript:
-      engine: "Denizen"
+      engine: "Denizen" #Note that specifically here the language engine is the denizen plugin. That is why its name is given here. If you do not have it installed, then there will be an error.
       file: ".dsc"
       
     SkriptLang:
-      engine: "Skript"
+      engine: "Skript" #Same as Denizen
       file: ".sk"
 ```
+
+At the moment, the plugin has **4 engines. One for each language**.
+
 Here you can add any number of languages.
 
 You can also connect any other scripting language. To do this, you need to learn [[how to connect addons to the plugin|AddonGuide]]
 
 If you do not know how to program scripts in these languages for this plugin, we recommend visiting the [[this guide|ProgrammingGuide]]
 
-### Types of dices
+## Types of dices
 section under development...
 
 
